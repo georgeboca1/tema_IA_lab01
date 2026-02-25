@@ -30,13 +30,10 @@ def read_file_and_convert(file: str) -> tuple:
         return a, b
 
 
-def main():
+
+if __name__ == "__main__":
     a, b = read_file_and_convert("data.in")
 
     print(f"Folosind scipy.spatial.distance.cityblock: {distance.cityblock(a,b)}")
 
     print(f"Folosind metoda proprie: {sum(abs(a[i] - b[i]) for i in range(len(a)))}")
-
-
-if __name__ == "__main__":
-    main()
